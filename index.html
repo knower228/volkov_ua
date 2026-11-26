@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Волков Юрий Александрович</title>
+</head>
+<body>
+  <!-- Здесь размещается видимое содержимое страницы -->
+  <h1>hello world</h1>
+  <h2>huhurheuhu</h2>
+  <meta charset="UTF-8">
+  <title>Tooltip</title>
+  <style>
+    .tooltip {
+      position: relative;
+      border-bottom: 1px dashed #3498db;
+      cursor: help;
+      color: #3498db;
+    }
+
+    .tooltip .tooltip-text {
+      visibility: hidden;
+      opacity: 0;
+      transition: opacity 0.3s;
+
+      position: absolute;
+      bottom: 125%;           /* над словом */
+      left: 50%;
+      transform: translateX(-50%);
+
+      background: #2c3e50;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 6px;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      z-index: 10;
+    }
+
+    /* Маленькая стрелочка вниз */
+    .tooltip .tooltip-text::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 6px solid transparent;
+      border-top-color: #2c3e50;
+    }
+
+    .tooltip:hover .tooltip-text {
+      visibility: visible;
+      opacity: 1;
+    }
+  </style>
+
+<body style="padding: 100px; font-family: sans-serif;">
+
+  <p>
+    Наведите на
+    <span class="tooltip">
+      это слово
+      <span class="tooltip-text">Пояснение, которое появляется при наведении</span>
+    </span>
+    и увидите подсказку.
+  </p>
+
+</body>
+</html>
+  <p>Это базовый HTML-документ.</p>
+</body>
+</html>

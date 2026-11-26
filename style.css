@@ -1,0 +1,14 @@
+body {
+  /* Фон */
+  background-color: #f0f4f8;  /* светло-голубой оттенок */
+
+  /* Центрирование текста по горизонтали */
+  text-align: center;
+
+  /* Отступы, чтобы текст не прилипал к краям */
+  padding: 40px 20px;
+
+  /* Шрифт и цвет текста */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #2c3e50;
+}
